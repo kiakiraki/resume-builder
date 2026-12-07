@@ -187,27 +187,9 @@ body {
   object-position: center top;
 }
 
-.photo-placeholder {
-  text-align: center;
-  font-size: 6pt;
-  color: #666;
-  padding: 1mm;
-}
-
-.photo-placeholder span {
-  display: block;
-  margin-bottom: 1mm;
-  font-size: 7pt;
-}
-
-.photo-guide {
-  text-align: left;
-  line-height: 1.2;
-}
-
-.photo-guide p {
-  margin: 0;
-  font-size: 5pt;
+/* 写真なしの場合は写真欄を省略し、氏名・生年月日欄を全幅にする */
+.name-photo-area.no-photo {
+  grid-template-columns: 1fr;
 }
 
 /* 住所テーブル */
