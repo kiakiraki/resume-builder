@@ -64,7 +64,7 @@ const licensesPadded = padRows(licenses, LICENSE_ROWS);
         </div>
 
         <!-- 氏名・写真エリア -->
-        <div class="name-photo-area">
+        <div class={`name-photo-area ${photoSrc ? '' : 'no-photo'}`}>
           <table class="name-table">
             <tbody>
               <tr class="kana-row">
@@ -96,24 +96,13 @@ const licensesPadded = padRows(licenses, LICENSE_ROWS);
             </tbody>
           </table>
 
-          <div class="photo-area">
-            <div class="photo-box">
-              {photoSrc ? (
+          {photoSrc && (
+            <div class="photo-area">
+              <div class="photo-box">
                 <img src={photoSrc} alt="証明写真" />
-              ) : (
-                <div class="photo-placeholder">
-                  <span>写真をはる位置</span>
-                  <div class="photo-guide">
-                    <p>写真をはる必要がある場合</p>
-                    <p>1. 縦 36〜40mm</p>
-                    <p>   横 24〜30mm</p>
-                    <p>2. 本人単身胸から上</p>
-                    <p>3. 裏面のりづけ</p>
-                  </div>
-                </div>
-              )}
+              </div>
             </div>
-          </div>
+          )}
         </div>
 
         <!-- 現住所 -->
